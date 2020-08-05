@@ -22,7 +22,7 @@ Save time by searching products quickly.
 
 2) Student Profile show:
 
-As a user, I want to know that the product I am purchasing is it safe and know the price and picture in details so that I can get the best product.
+As a user, I want to know that the student I am purchasing is it safe and know the price and picture in details so that I can get the best product.
 
 Confirmation/Acceptance Criteria:
 
@@ -66,11 +66,14 @@ User review:
 
 There will be another option where our customer who will buy our product they can also giver their user review so that we all can know how our products are and this review will also can help up to improve. They can also give review to our website.
 
-6) Grading 
+6) Grading :
 
 
-7) Missing lecture
+7) Missing lecture :
+
+As a student, I can download files uploaded by lecturers, so that I can get my own copy of the files.
 
 
+8) Online consult :
 
-8) Online consult
+As a student, I can download files uploaded by lecturers, so that I can get my own copy of the files.
