@@ -18,9 +18,9 @@ Confirmation/Acceptance Criteria:
 To get details of all products by using the feature.
 Save time by searching products quickly.
 
-Kazi Mohammed Sakib
 
-2) Product show:
+
+2) Student Profile show:
 
 As a user, I want to know that the product I am purchasing is it safe and know the price and picture in details so that I can get the best product.
 
@@ -41,7 +41,7 @@ mobile SMS or mobile application system.
 Enjoy the flexibility of payment method.
 Nuzhat Arifa Haque
 
-3) Payment Method:
+3) class schedual:
 
 This feature will be included about the payment method of the customer. How the customer is going to pay, like if he/she is paying through a card, and if its card then debit or credit and the bank under which they are going to complete their payment.
 
@@ -49,7 +49,7 @@ Confirmation/Acceptance Criteria:
 
 User will be able to pay for the product through this process.
 
-4) Shopping Cart:
+4) Attendence:
 
 Through this feature, products will be added on the card. By selecting products, for next procedure, this shopping cart feature will be needed. Amount showed in the cart, user need to pay the price through payment procedure.
 
@@ -57,12 +57,16 @@ Confirmation/Acceptance Criteria:
 
 User will be able to see the amount he/she needed to pay, and will be able to see the selected product in the cart.
 
-Shawon howlader
 
-5) Product details:
+5)Student Behaviour Tracking and Analytics :
 
 All the product will be shown with their price so that our customers can see and choose the best possible product for them. All the product will be shown with detail and with their specifications.
 
 User review:
 
 There will be another option where our customer who will buy our product they can also giver their user review so that we all can know how our products are and this review will also can help up to improve. They can also give review to our website.
+
+6) Grading 
+
+
+7)
