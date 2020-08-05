@@ -48,11 +48,23 @@ As a user , i want to track the students behavior, so that i can take any action
 * User can report any comment/action to the authorities about the student
 
 6) Grading :
+As a user, i want to update the grade of students , so that they can be able to receive the results. 
+
+**Confirmation/Acceptance Criteria:**
+
+* Can update the grade.
+* View previous grade.
+* Calculate the grade.
 
 
 7) Missing lecture :
 
 As a student, I can download files uploaded by lecturers, so that I can get my own copy of the files.
+
+**Confirmation/Acceptance Criteria:**
+* Can view the notes.
+* Share them with other student
+
 
 
 8) Online consult :
