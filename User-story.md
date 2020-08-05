@@ -41,7 +41,7 @@ mobile SMS or mobile application system.
 Enjoy the flexibility of payment method.
 Nuzhat Arifa Haque
 
-3) class schedual:
+3) class schedule:
 
 This feature will be included about the payment method of the customer. How the customer is going to pay, like if he/she is paying through a card, and if its card then debit or credit and the bank under which they are going to complete their payment.
 
@@ -49,7 +49,7 @@ Confirmation/Acceptance Criteria:
 
 User will be able to pay for the product through this process.
 
-4) Attendence:
+4) Attendance:
 
 Through this feature, products will be added on the card. By selecting products, for next procedure, this shopping cart feature will be needed. Amount showed in the cart, user need to pay the price through payment procedure.
 
@@ -69,4 +69,8 @@ There will be another option where our customer who will buy our product they ca
 6) Grading 
 
 
-7)
+7) Missing lecture
+
+
+
+8) Online consult
