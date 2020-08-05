@@ -9,7 +9,9 @@ Confirmation/Acceptance Criteria:
 Decide whether to buy any product or not
 See details of any product.
 Enjoy the flexibility of online shopping.
-Searching products:
+
+
+#Searching Student:
 
 As a user i want to search for any category products so that i can get to know the details of products faster.
 
