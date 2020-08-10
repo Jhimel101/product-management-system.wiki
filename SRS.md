@@ -26,9 +26,9 @@ The system would be beneficial for the store or company who wants to manage thei
 
 **2.4. Software Interfaces**
 
-a)        HTML, CSS, JAVASCRIPT, PHP
-b)        XAM App, Subline text
-c)        MS SQL Server 2000 for backend
+* a)        HTML, CSS, JAVASCRIPT, PHP
+* b)        XAM App, Subline text
+* c)        MS SQL Server 2000 for backend
 
 
 **2.5.Constrains**
