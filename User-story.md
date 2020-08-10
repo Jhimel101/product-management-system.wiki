@@ -38,14 +38,14 @@ As a user, I want to see the memo list of my product so that I can see the price
 * User can check or report about my fault.
 
 
-**5)Student Behavior Tracking and Analytics :**
+**5)Product Delete:**
 
-As a user , i want to track the students behavior, so that i can take any action about him/her when needed. 
+As a user, I want to delete the product from the product list, so that I can change it anytime. 
 
 **Confirmation/Acceptance Criteria:**
 
-* Will be able to check the history of academic behavior.
-* User can report any comment/action to the authorities about the student
+* Will be able to check the product list.
+* 
 
 6) Grading :
 As a user, i want to update the grade of students , so that they can be able to receive the results. 
