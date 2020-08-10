@@ -17,9 +17,9 @@ The system would be beneficial for the store or company who wants to manage thei
 
 **2.1. User Characteristics**
 
-·	Qualification: At least matriculation and comfortable with English.
-·	Experience: Should be well versed/informed about the tracking of the products.
-·	Technical Experience: Elementary knowledge of computers
+* ·	Qualification: At least matriculation and comfortable with English.
+* ·	Experience: Should be well versed/informed about the tracking of the products.
+* ·	Technical Experience: Elementary knowledge of computers
 
 
 **2.2. User Interfaces**
