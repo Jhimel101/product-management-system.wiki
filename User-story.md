@@ -20,7 +20,17 @@ Know the product price, date, and everything.
 Know every detail of the product so that there will be no mistake.
 
 
-**3) Add to cart:**
+**3)Product Delete:**
+
+As a user, I want to delete the product from the product list, so that I can change it anytime. 
+
+**Confirmation/Acceptance Criteria:**
+
+* Will be able to check the product list.
+* 
+
+
+**4) Add to cart:**
 As a user, I want to add the product to the cart so that I can see the price list of all my product prices which I purchase.
 
 **Confirmation/Acceptance Criteria:**
@@ -28,7 +38,7 @@ As a user, I want to add the product to the cart so that I can see the price lis
 * User will be able to add or remove any product from the cart.
 * User can check or update the product list which he want to purchase.
 
-**4) Memo Print:**
+**5) Memo Print:**
 
 As a user, I want to see the memo list of my product so that I can see the price and list of product which I have purchased.
 
@@ -38,35 +48,15 @@ As a user, I want to see the memo list of my product so that I can see the price
 * User can check or report about my fault.
 
 
-**5)Product Delete:**
 
-As a user, I want to delete the product from the product list, so that I can change it anytime. 
-
-**Confirmation/Acceptance Criteria:**
-
-* Will be able to check the product list.
-* 
-
-6) Grading :
-As a user, i want to update the grade of students , so that they can be able to receive the results. 
+**6) Online Order :
+As a user, I can order product from the application, so that I can get it easily. 
 
 **Confirmation/Acceptance Criteria:**
 
-* Can update the grade.
-* View previous grade.
-* Calculate the grade.
+* Can update the product.
+* View previous product.
+* Calculate all price.
 
-
-7) Missing lecture :
-
-As a student, I can download files uploaded by lecturers, so that I can get my own copy of the files.
-
-**Confirmation/Acceptance Criteria:**
-* Can view the notes.
-* Share them with other student
-
-
-
-8) Online consult :
 
 
