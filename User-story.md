@@ -1,41 +1,41 @@
 # Update
 
-**1) Add/Remove Students:**
+**1) Product show:**
 
-As a user, I want to add/remove any student from student list so that I can select or deselect any student i can before start any class.
-
-**Confirmation/Acceptance Criteria:**
-
-* Decide whether to add any student or not
-* See details of any student.
-
-
-**2) Student Profile show:**
-
-As a user, I want to see the profile with details such as id,picture,GGPA etc. so that i can confirm identification of any student.
-**Confirmation/Acceptance Criteria:**
-
-Can find any student.
-Know the student history.
-Know every detail of the user information so that there will be no mistake.
-
-
-**3) class schedule:**
-As a user, i want to see the class schedule so that it will be pen and paper free and can be checked anytime anywhere.
+As a user, I can see any product from the product list so that I can select or deselect any product before purchase.
 
 **Confirmation/Acceptance Criteria:**
 
-* User will be able to reschedule the class time.
-* User can check or update the schedule.
+* Decide whether to add any product or not
+* See details of any product.
 
-**4) Attendance:**
 
-As a user , i want to take attendance so that i can record them and check when needed.
+**2) Product Insert:**
+
+As a user, I can insert any new product, change the price and details so that the new product will be on the product show list.
+**Confirmation/Acceptance Criteria:**
+
+Can find any Product.
+Know the product price, date, and everything.
+Know every detail of the product so that there will be no mistake.
+
+
+**3) Add to cart:**
+As a user, I want to add the product to the cart so that I can see the price list of all my product prices which I purchase.
 
 **Confirmation/Acceptance Criteria:**
 
-* User will be able to take the attendance.
-* User can check or report about absence.
+* User will be able to add or remove any product from the cart.
+* User can check or update the product list which he want to purchase.
+
+**4) Memo Print:**
+
+As a user, I want to see the memo list of my product so that I can see the price and list of product which I have purchased.
+
+**Confirmation/Acceptance Criteria:**
+
+* User will be able to see the product list and price.
+* User can check or report about my fault.
 
 
 **5)Student Behavior Tracking and Analytics :**
