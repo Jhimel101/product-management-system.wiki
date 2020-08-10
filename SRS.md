@@ -34,7 +34,7 @@ The system would be beneficial for the store or company who wants to manage thei
 **2.5.Constrains**
 
 There will only be one administrator.
-The delete operation is available only to the administrator. To reduce the complexity of the system, there is no check on delete operation. Hence, administrator should be very careful before deletion of any record and he/she will be responsible for data consistency.
+The delete operation is available only to the administrator. To reduce the complexity of the system, there is no check on delete operation. Hence, the administrator should be very careful before deletion of any record and he/she will be responsible for data consistency.
 
 
-**2.6. Assumptions and Dependencies:**
+
