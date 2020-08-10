@@ -30,13 +30,13 @@ As a user, I want to delete the product from the product list, so that I can cha
 * 
 
 
-**4) Add to cart:**
-As a user, I want to add the product to the cart so that I can see the price list of all my product prices which I purchase.
+**4) Upcoming Product:**
+As a user, I want to see the upcoming product so that I can see the price list of all my product prices which will come in future.
 
 **Confirmation/Acceptance Criteria:**
 
-* User will be able to add or remove any product from the cart.
-* User can check or update the product list which he want to purchase.
+* Users will be able to see new products from the upcoming list.
+* User can check or get a notification of the product list which I can to purchase in future.
 
 **5) Memo Print:**
 
@@ -50,13 +50,13 @@ As a user, I want to see the memo list of my product so that I can see the price
 
 
 **6) Online Order :
-As a user, I can order product from the application, so that I can get it easily. 
+As a user, I can order a product from the application, so that I can get it easily. 
 
 **Confirmation/Acceptance Criteria:**
 
 * Can update the product.
 * View previous product.
-* Calculate all price.
+* Calculate all prices.
 
 
 
