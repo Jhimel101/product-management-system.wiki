@@ -11,7 +11,13 @@ In a store , where everything like product tracking , product identification, up
 Product management system focuses on the company, store, the stakeholders and applications, which allow for online management of products.
 The system will provide easy tracking and managing of products. User can easily update product , keep selling details, calculating them ,can check any product details, dropping any of them from the system, giving receipt to the customer.
 The system would be beneficial for the store or company who wants to manage their products smartly and profitably. The system can be used very easily and anyone can use. So from any small store holders to big companies can use the system largely. And this is a big scope of success from this system.
+***1.3 Intended Use**
 
+Product management drives the business case and justification to start new product development and has an active role throughout the steps and or stages to develop, test and launch a new product. Product management is also involved in product change and lifecycle decisions and planning.
+
+**1.4 Product Scope**
+
+It's important to know the difference: Product scope is defined as the functions and features that characterize a product or a service. Project scope, on the other hand, is the work that must be done in order to deliver a product according to the product's scope (required functions and features)
 
 **2.Overall Description:**
 
