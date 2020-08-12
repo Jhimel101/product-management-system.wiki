@@ -44,6 +44,7 @@ Product Managers are accountable for building products with the team in order to
 
 There will only be one administrator.
 The delete operation is available only to the administrator. To reduce the complexity of the system, there is no check on delete operation. Hence, the administrator should be very careful before deletion of any record and he/she will be responsible for data consistency.
+
 **3. Requirements**
 
 **3.1 . Functional Requirements**
