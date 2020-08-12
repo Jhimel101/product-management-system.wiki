@@ -24,14 +24,14 @@ The system would be beneficial for the store or company who wants to manage thei
 
 **2.2. User Interfaces**
 
-**2.4. Software Interfaces**
+**2.3. Software Interfaces**
 
 * a)        HTML, CSS, JAVASCRIPT, PHP
 * b)        XAM App, Subline text
 * c)        MS SQL Server 2000 for backend
 
 
-**2.5.Constrains**
+**2.4.Constrains**
 
 There will only be one administrator.
 The delete operation is available only to the administrator. To reduce the complexity of the system, there is no check on delete operation. Hence, the administrator should be very careful before deletion of any record and he/she will be responsible for data consistency.
