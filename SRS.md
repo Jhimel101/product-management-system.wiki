@@ -109,6 +109,11 @@ As a user, I can order a product from the application, so that I can get it easi
 * View previous product.
 * Calculate all prices.
 
-
+**3.2 Non-functional Requirements**
+1.performance
+2. security
+3. availability
+4.servicebility
+5.capacity
 
 
