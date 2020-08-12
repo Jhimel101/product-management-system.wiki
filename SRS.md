@@ -46,16 +46,18 @@ As a user, I can see any product from the product list so that I can select or d
 
 * Decide whether to add any product or not
 * See details of any product.
+* give the price of the product
 
 
 **2) Product Insert:**
 
 As a user, I can insert any new product, change the price and details so that the new product will be on the product show list.
+
 **Confirmation/Acceptance Criteria:**
 
-Can find any Product.
-Know the product price, date, and everything.
-Know every detail of the product so that there will be no mistake.
+*Can find any Product.
+*Know the product price, date, and everything.
+*Know every detail of the product so that there will be no mistake.
 
 
 **3)Product Delete:**
@@ -65,16 +67,16 @@ As a user, I want to delete the product from the product list, so that I can cha
 **Confirmation/Acceptance Criteria:**
 
 * Will be able to check the product list.
-* 
+* it will be helpful for the user.
 
 
 **4) Upcoming Product:**
-As a user, I want to see the upcoming product so that I can see the price list of all my product prices which will come in future.
+As a user, I want to see the upcoming product so that I can see the price list of all my product prices which will come in the future.
 
 **Confirmation/Acceptance Criteria:**
 
 * Users will be able to see new products from the upcoming list.
-* User can check or get a notification of the product list which I can to purchase in future.
+* User can check or get a notification of the product list which I can purchase in the future.
 
 **5) Memo Print:**
 
