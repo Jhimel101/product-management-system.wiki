@@ -30,7 +30,8 @@ It's important to know the difference: Product scope is defined as the functions
 * ·	Technical Experience: Elementary knowledge of computers
 
 
-**2.2. User Interfaces**
+**2.2. User Need**
+Product Managers are accountable for building products with the team in order to achieve main business objectives and solve customers' needs. In summary, they are responsible for the speed and quality of the team's decisions to maximize impact.
 
 **2.3. Software Interfaces**
 
