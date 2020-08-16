@@ -66,9 +66,9 @@ As a user, I can insert any new product, change the price and details so that th
 
 **Confirmation/Acceptance Criteria:**
 
-> *Can add any Product. 
-> *Know the product demand. 
-> *Know every detail of the product so that there will be no mistake. 
+> * Can add any Product. 
+> * Know the product demand. 
+> * Know every detail of the product so that there will be no mistake. 
 
 
 **3)Remove Product:**
