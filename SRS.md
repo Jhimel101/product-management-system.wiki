@@ -42,14 +42,14 @@ Product Managers are accountable for building products with the team in order to
 
 **2.4.Constrains**
 
-There will only be one administrator.
-The delete operation is available only to the administrator. To reduce the complexity of the system, there is no check on delete operation. Hence, the administrator should be very careful before deletion of any record and he/she will be responsible for data consistency.
+There will only be one administrator/owner.
+The add and remove item is performed by administrator/owner. Manager can check product list and request/inform owner to add or remove certain product.
 
 **3. Requirements**
 
 **3.1 . Functional Requirements**
 
-**1) Product Display:**
+**1) Product List:**
 
 As a user, I can see any product from the product list so that I can select or deselect any product before purchase.
 
@@ -60,34 +60,35 @@ As a user, I can see any product from the product list so that I can select or d
 > * give the price of the product
 
 
-**2) New Product:**
+**2) Add Product:**
 
 As a user, I can insert any new product, change the price and details so that the new product will be on the product show list.
 
 **Confirmation/Acceptance Criteria:**
 
-> *Can find any Product.
-> *Know the product price, date, and everything.
+> *Can add any Product.
+> *Know the product demand.
 > *Know every detail of the product so that there will be no mistake.
 
 
-**3)Product Delete:**
+**3)Remove Product:**
 
 As a user, I want to delete the product from the product list, so that I can change it anytime. 
 
 **Confirmation/Acceptance Criteria:**
 
-> * Will be able to check the product list.
-> * it will be helpful for the user.
+> * Can remove a product if it's demand is low.
+> * Remove faulty product.
 
 
-**4) Upcoming Product:**
-As a user, I want to see the upcoming product so that I can see the price list of all my product prices which will come in the future.
+**4) Request Product:**
+As a user, I can see upcoming product and request for new products.
 
 **Confirmation/Acceptance Criteria:**
 
+> * User can request for new products.
 > * Users will be able to see new products from the upcoming list.
-> * User can check or get a notification of the product list which I can purchase in the future.
+> * User can check or get a notification of the product list.
 
 **5) Order:**
 
