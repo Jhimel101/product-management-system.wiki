@@ -1,0 +1,1 @@
+[Database Schema](https://drive.google.com/file/d/1gwzBI05YYVXLBBXK_JcPiUctoZdo-UBt/view?usp=sharing)
