@@ -1,3 +1,3 @@
-**# phpDox**
+****phpDox****
 
 phpDox is the documentation generator for PHP projects. Using PHP-Parser, phpDox will always be able to parse PHP code that uses the latest syntax features of the language. An API is provided to register custom or extended backends as well as additional DocBlock annotation parsers. The enricher subsystem of phpDox is based on plugins. Writing enricher plugins is easy and allows phpDox to process additional information from new tools quickly. The generator subsystem is based on plugins, so-called engines. The default HTML engine uses XSLT stylesheets that ship with phpDox and can be adapted or replaced to customize the presentation of the information that is processed. It's fast, too. It takes 1.26 minutes (and 50 MB of memory) to process Zend Framework 2 on the first run. And only 24.6 seconds (and 11.75 MB of memory) on subsequent runs.
