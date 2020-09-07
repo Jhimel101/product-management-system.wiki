@@ -50,4 +50,21 @@ PHP supports not only strict comparison but also loose comparison (==, !=). Type
 
 
 
-Writing the check target on the left is called a Yoda notation. If the === was to be mistaken with =, $value = null doesn't result in an error, but null = $value does. Because of this, Yoda notations are said to reduce bugs. However, Yoda notations are not recommended in the CakePHP coding standard, especially when considering code legibility.
+## Variables
+Variable names should be as descriptive as possible, but also as short as possible. Normal variables should start with a lowercase letter, and should be written in camelBack in case of multiple words. Variables containing objects should start with a capital letter, and in some way associate to the class the variable is an object of. Example:
+
+`<?php`
+`$user = 'John';`
+`$users = array('John', 'Hans', 'Arne');`
+
+`$Dispatcher = new Dispatcher();`
+
+## Function Calls
+Functions should be called without space between function’s name and starting bracket. There should be one space between every parameter of a function call:
+
+<?php
+$var = foo($bar, $bar2, $bar3);
+As you can see above there should be one space on both sides of equals sign (=).
+
+## Method definition
+Parameters with a default value, should be placed last in function definition. Try to make your functions return something, at least true or false = so it can be determined whether the function call was successful:
