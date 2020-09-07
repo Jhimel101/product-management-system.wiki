@@ -24,18 +24,18 @@ if ($value === null) {
 
 PHP supports not only strict comparison but also loose comparison (==, !=). Types are cast when loosely comparing primitive types. This behavior is useful in some ways but may result in returning unexpected true results.
 
-$value = 0;
-if ($value == null) {
-    // null becomes 0 when cast to int
-    // The comparison returns true, so the body is executed
-}
-Also, we should have the check target of the comparison on the right.
-// not recommended（called Yoda notations, or Yoda conditions）
-if (null === $value) {
-    // ...
-}
-// recommended
-if ($value === null) {
-    // ...
-}
+`$value = 0;`
+`if ($value == null) {`
+    `// null becomes 0 when cast to int`
+    `// The comparison returns true, so the body is executed`
+`}`
+`Also, we should have the check target of the comparison on the right.`
+`// not recommended（called Yoda notations, or Yoda conditions）`
+`if (null === $value) {`
+    `// ...`
+`}`
+`// recommended`
+`if ($value === null) {`
+    `// ...`
+`}`
 Writing the check target on the left is called a Yoda notation. If the === was to be mistaken with =, $value = null doesn't result in an error, but null = $value does. Because of this, Yoda notations are said to reduce bugs. However, Yoda notations are not recommended in the CakePHP coding standard, especially when considering code legibility.
