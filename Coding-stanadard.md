@@ -11,33 +11,38 @@ In CakePHP coding standards, lines are recommended to be under 100 letters and a
 We must not nest ternary operators.
 Nesting ternary operators makes code hard to read. It becomes harder to understand what is evaluated first and what value is returned. We should use ‘if’ statements and write them more clearly.
 
-$variable = false;
-if(isset($options['variable']) && isset($options['othervar'])) {
-    $variable = true;
-}
+`$variable = false;`
+`if(isset($options['variable']) && isset($options['othervar']))
+ {`
+    `$variable = true;`
+`}`
 
 ## ****Comparison****
 For comparison, we should use strict comparison (===, !==) whenever possible.
 
-``if ($value === null) {``
+``if ($value === null)
+ {``
     ``// ...``
-``}``.
+``}``
 
 PHP supports not only strict comparison but also loose comparison (==, !=). Types are cast when loosely comparing primitive types. This behavior is useful in some ways but may result in returning unexpected true results.
 
 
  `$value = 0;`
- `if ($value == null) {`
+ `if ($value == null)
+ {`
      `// null becomes 0 when cast to int`
      `// The comparison returns true, so the body is executed`
  `}`
  `Also, we should have the check target of the comparison on the right.`
  `// not recommended（called Yoda notations, or Yoda conditions）`
- `if (null === $value) {`
+ `if (null === $value) 
+{`
      `// ...`
  `}`
  `// recommended`
- `if ($value === null) {`
+ `if ($value === null)
+ {`
      `// ...`
  `}`
 
