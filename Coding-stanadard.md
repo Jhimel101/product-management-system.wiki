@@ -1,10 +1,12 @@
 ### Cake PHP Coding Standards
 
 
-****About CakePHP****
+# CakePHP
 CakePHP is an open-source web framework. Many long web services are likely to be using CakePHP. Since developers from CakePHP participate in PHP-FIG, the standards basically follow PSR-2. However, there are a few additional standards to be followed.
+
 ****Line Length****
 In CakePHP coding standards, lines are recommended to be under 100 letters and are required to be under 120 letters.
+
 ****Ternary Operators****
 We must not nest ternary operators.
 Nesting ternary operators makes code hard to read. It becomes harder to understand what is evaluated first and what value is returned. We should use ‘if’ statements and write them more clearly.
@@ -13,6 +15,7 @@ $variable = false;
 if(isset($options['variable']) && isset($options['othervar'])) {
     $variable = true;
 }
+
 ****Comparison****
 For comparison, we should use strict comparison (===, !==) whenever possible.
 if ($value === null) {
