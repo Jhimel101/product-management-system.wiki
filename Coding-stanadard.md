@@ -40,6 +40,8 @@ PHP supports not only strict comparison but also loose comparison (==, !=). Type
      `// ...`
  `}`
 
+***
+
 
 
 Writing the check target on the left is called a Yoda notation. If the === was to be mistaken with =, $value = null doesn't result in an error, but null = $value does. Because of this, Yoda notations are said to reduce bugs. However, Yoda notations are not recommended in the CakePHP coding standard, especially when considering code legibility.
