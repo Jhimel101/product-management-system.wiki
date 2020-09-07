@@ -18,9 +18,10 @@ if(isset($options['variable']) && isset($options['othervar'])) {
 
 ## ****Comparison****
 For comparison, we should use strict comparison (===, !==) whenever possible.
+
 ``if ($value === null) {``
     ``// ...``
-``}``
+``}``.
 
 PHP supports not only strict comparison but also loose comparison (==, !=). Types are cast when loosely comparing primitive types. This behavior is useful in some ways but may result in returning unexpected true results.
 
