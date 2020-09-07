@@ -18,9 +18,9 @@ if(isset($options['variable']) && isset($options['othervar'])) {
 
 ## ****Comparison****
 For comparison, we should use strict comparison (===, !==) whenever possible.
-if ($value === null) {
-    // ...
-}
+``if ($value === null) {``
+    ``// ...``
+``}``
 
 PHP supports not only strict comparison but also loose comparison (==, !=). Types are cast when loosely comparing primitive types. This behavior is useful in some ways but may result in returning unexpected true results.
 
@@ -39,8 +39,7 @@ PHP supports not only strict comparison but also loose comparison (==, !=). Type
  `if ($value === null) {`
      `// ...`
  `}`
-***
-***
+
 
 
 Writing the check target on the left is called a Yoda notation. If the === was to be mistaken with =, $value = null doesn't result in an error, but null = $value does. Because of this, Yoda notations are said to reduce bugs. However, Yoda notations are not recommended in the CakePHP coding standard, especially when considering code legibility.
