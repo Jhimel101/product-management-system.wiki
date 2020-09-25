@@ -1,4 +1,4 @@
-**CakePHP **is an open source PhP framework for developing web applications. CakePHP lets you build these applications much faster and also makes your task simpler by minimizing the requirement of building your application from scratch.
+**CakePHP** is an open source PhP framework for developing web applications. CakePHP lets you build these applications much faster and also makes your task simpler by minimizing the requirement of building your application from scratch.
 The CakePHP website describes itself as:
 “CakePHP makes building web applications simpler, faster, while requiring less code. A modern PHP 7 framework offering a flexible database access layer and a powerful scaffolding system that makes building both small and complex systems simpler, easier and, of course, tastier. Build fast, grow solid with CakePHP.”
 
