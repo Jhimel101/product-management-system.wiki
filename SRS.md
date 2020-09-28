@@ -49,73 +49,20 @@ The add and remove item is performed by administrator/owner. Manager can check p
 
 **3.1 . Functional Requirements**
 
-**1) Product List:**
+Features of the Project
 
-As a user, I can see any product from the product list so that I can select or deselect any product before purchase.
+User Registration
+User login system
+Change password
+Forgot password
+Profile management system.
+Shopping cart
+Wishlist
+Order History
 
-**Confirmation/Acceptance Criteria:**
+Features of Admin
 
-> * Decide whether to add any product or not
-> * See details of any product.
-> * give the price of the product
-
-
-**2) Add Product:**
-
-As a user, I can insert any new product, change the price and details so that the new product will be on the product show list.
-
-**Confirmation/Acceptance Criteria:**
-
-> * Can add any Product. 
-> * Know the product demand. 
-> * Know every detail of the product so that there will be no mistake. 
-
-
-**3)Remove Product:**
-
-As a user, I want to delete the product from the product list, so that I can change it anytime. 
-
-**Confirmation/Acceptance Criteria:**
-
-> * Can remove a product if it's demand is low.
-> * Remove faulty product.
-
-
-**4) Request Product:**
-As a user, I can see upcoming product and request for new products.
-
-**Confirmation/Acceptance Criteria:**
-
-> * User can request for new products.
-> * Users will be able to see new products from the upcoming list.
-> * User can check or get a notification of the product list.
-
-**5) Order:**
-
-As a user, I can order a product from the application, so that I can get it easily.
-
-**Confirmation/Acceptance Criteria:**
-
-> * User will be able to see the product list and add product to their cart.
-> * User can pick up ordered product from the shop or can have delivered to an address.
-
-
-
-**6) Return Product :**
-
-As a user, I can return a product if it's faulty. 
-
-**Confirmation/Acceptance Criteria:**
-
-> * Can return a product.
-
-
-**3.2 Non-functional Requirements** 
-
-> 1. performance
-> 2. security
-> 3. availability
-> 4. serviceability
-> 5. capacity
-
-
+Product Management(Add,Update, Delete)
+Order Management System
+User Management
+Category/ Sub Category Creation and many more
