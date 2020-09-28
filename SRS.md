@@ -51,18 +51,18 @@ The add and remove item is performed by administrator/owner. Manager can check p
 
 Features of the Project
 
-User Registration
-User login system
-Change password
-Forgot password
-Profile management system.
-Shopping cart
-Wishlist
-Order History
+1User Registration
+2User login system
+3Change password
+4Forgot password
+5Profile management system.
+6Shopping cart
+7Wishlist
+8Order History
 
 Features of Admin
 
-Product Management(Add,Update, Delete)
-Order Management System
-User Management
-Category/ Sub Category Creation and many more
+1Product Management(Add,Update, Delete)
+2Order Management System
+3User Management
+4Category/ Sub Category Creation and many more
