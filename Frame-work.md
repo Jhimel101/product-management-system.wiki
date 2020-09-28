@@ -1,24 +1,62 @@
-**CakePHP** is an open source PhP framework for developing web applications. CakePHP lets you build these applications much faster and also makes your task simpler by minimizing the requirement of building your application from scratch.
-The CakePHP website describes itself as:
-“CakePHP makes building web applications simpler, faster, while requiring less code. A modern PHP 7 framework offering a flexible database access layer and a powerful scaffolding system that makes building both small and complex systems simpler, easier and, of course, tastier. Build fast, grow solid with CakePHP.”
+**Bootstrap** is a free and open-source front-end framework for designing websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. Unlike many earlier web frameworks, it concerns itself with front-end development only.
 
-Why Use CakePHP?
-Apart from being convenient and flexible, there’s more to CakePHP which makes it a preferred PhP development framework for many. If you are also among the indecisive lot who can’t decide if you should go with CakePHP web application development, here are a few reasons why you should.
+Bootstrap, originally named Twitter Blueprint, was developed by Nirav Panchal and Jacob Thornton at Twitter as a framework to encourage consistency across internal tools. Before Bootstrap, various libraries were used for interface development, which led to inconsistencies and a high maintenance burden. According to Twitter developer Mark Otto:
 
-MVC architecture
-CakePHP follows MVC or ‘Model View Controller’ as its software design pattern. The MVC pattern divides your application into three major components. Each component is developed to handle different aspects. The ‘Model’ is designed to support all data related logic that you work with. With model class, you can insert, update, delete or read the data from the database. The second tier i.e. ‘View’ supports data rendering on the screen. It is used for all the UI logic related to the application.
-The ‘Controller’ processes and reacts to actions and can alter data before it interacts with the model (database). Basically, it acts as an interface between Model and View components. The pattern makes it easier to split logic and presentation which comes handy for large applications and sites.
-Convenient Extensions
-If you are using CakePHP, you can easily extend your project with components, behaviors, and plug-ins. It allows you to create parts of the reusable code which becomes useful for multiple projects. By expanding the functionality using these components, behaviors, and plug-ins, you can create a generalized library instead of Cake’s extending core libraries. This library can be shared between different models, controllers, and views and can be used in other projects as well. Moreover, there are a lot of plugins, helpers, and components available for CakePHP users which are developed by well defined conventions of CakePHP so you don’t have to write everything from the scratch.
-Easy configuration
-It’s one of the most important reasons why majority of CakePHP users selected it as their web framework. With CakePHP, you just have to manage the database connections settings. Other than that, there isn’t any part of codes or configuration for which you need to state the location of the library or the specific url of the website. All of these functions are automated in CakePHP, making your work easier and swifter to a significant level.
-Object Relational Mapping
-Object relational mapping is a programming technique to facilitate data conversion between incompatible type systems in databases and object-oriented programming languages. That is, every table is represented from a class. These classes are responsible for the management of whatever happens with your data, its validity, interactions, and evolution of the information workflow in your domain of work. The built-in ORM of CakePHP specializes in relational databases and can be extended further to support substitute data sources. CakePHP aims at creating a hybrid implementation to create a fast and easy to use ORM.
-CRUD scaffolding
-CRUD is taken from the main activities involved in most the web applications namely Create, Read, Update, and Delete. It’s useful as it gives you a preliminary view of your application in just a single line of code.The bake.php core library has now changed /console/cake which makes it very easy to modify things as per the specific requirements of your application. The feature might be available in others as well but with CakePHP, it saves a lot of time.
-Compatibility with different versions of PhP
-Though some developers choose to believe that CakePHP works only for PhP4, it’s not true. CakePHP can be used both in PhP4 and PhP5. The portability hence providing another reason to go for it.
-Testing features
-Though it might not come handy to many, it’s an important feature for developers building large applications. CakePHP comes along the ability to create test to check your application and any criticality attached to it. There are two types of tests: core and custom. Both can be built easily. It’s useful for large applications where you might think of any part to be critical and the performance need regular checks.
-And many more reasons…
-CakePHP is undeniably one of the most popular frameworks for PhP development. It reduces the development costs to a considerable level and can rapidly build applications using code generation and other scaffolding features. There is no complicated configuration required, just setup your database and you are good to go! Moreover, most of the required features are built-in into the framework including translations, database access, caching, validation, authentication, and others. If you need more reasons, you should know that it works from any website directory and comes along with an active and effective community as well. To know more about what CakePHP can do for you, check out the CakePHP development services we offer.
+A super small group of developers and I got together to design and build a new internal tool and saw an opportunity to do something more. Through that process, we saw ourselves build something much more substantial than another internal tool. Months later, we ended up with an early version of Bootstrap as a way to document and share common design patterns and assets within the company.
+
+BootStrap Design Templates
+Bootstrap contains a variety of design templates. These design templates are based on and work with the following:
+
+HTML
+CSS
+Less (version 3)
+Sass (version 4)
+JavaScript Extensions (Optional).
+Background
+Bootstrap was originally named “Twitter blueprint.” In the beginning, it was just made as a framework to endorse and support consistency across internal tools. Before Bootstrap, there were several libraries that were being used for the development of interfaces. A large number of libraries caused a lot of inconsistencies. Along with the actual developer, Mark Otto and a few colleagues (several other team members from Twitter) contributed to this project in the Twitter "Hack Week." Bootstrap was then introduced as an open source project. It had a twelve-column responsive grid layout system. It was no longer used solely as an internal tool maintainer for Twitter.
+
+Versions of Bootstrap
+On October 29, 2014, Mark Otto announced that Bootstrap 4 was in development. The first ever alpha version of Bootstrap 4 released on August 19, 2015. The first beta version of Bootstrap released on August 10, 2017. The stable version of Bootstrap 4 was released on January 18, 2018. In short, getbootstrap.com is constantly working to improve and improvise the interface to so that it can appeal and help a large variety of people.
+
+Bootstrap 4
+This year, 2018, the newest version of Bootstrap has been introduced. It has been named "Bootstrap 4." This version has been claimed to be a newer and more advanced version of the previous version, "Bootstrap 3."
+
+Changes in Bootstrap 4
+A lot of changes have been made. These changes include:
+
+Switching from pixels to root ems.
+Global font-size was increased from 14px to 16px.
+The panel, the thumbnail, and the well components were dropped in favor of cards.
+The Glyphicons icon font was dropped.
+The pager component was dropped.
+Appealing Features of Bootstrap
+Bootstrap has a lot of features. These features not only make it stand out, but they also make it more popular even among those web designers who like to take things in a very conventional way.
+
+1. Easy to Begin With
+It is pretty easy, to begin with. Being easy to get started with is probably the first quality which makes Bootstrap very appealing.
+
+2. LESS as Well as CSS Files
+Bootstrap not only offers LESS files but also includes the old CSS files.
+
+3. Easily Customizable
+Despite the fact that Bootstrap is designed in responsive 12-column grids, layouts, and components, it is also very easy to customize. Whether you need a fixed grid or a responsive one, it can be made possible by making a few changes. Offsetting and nesting of columns are also easy to do in both CPU-based and mobile-based browser grids.
+
+4. Responsive Utility Classes
+Another prominent feature of Bootstrap is its responsive utility classes. Using responsive utility classes, a particular piece of content can be made to appear or hide only on devices depending on the size of the screen being used. This feature is extremely helpful for designers who want to make a mobile and tablet-friendly version of their websites.
+
+5. Components of Bootstrap
+Some of the components that come pre-styled in Bootstrap are:
+
+Drop-downs
+Button
+Navigation
+Badges Alerts
+Progress Bar
+6. Drop-Down Component Menu
+The drop-down component menu is a responsive additive feature of a website. To include it in a website, a lot of different plugins, mostly Java-based, are tested. But, via Bootstrap and its easy customizing options, this can easily be done in a matter of minutes.
+
+7. Bootstrap Templates
+The readily available templates make it easier for inexperienced users to create a website following a simple tutorial or demo available on the Bootstrap.
+
+Drawback of Bootstrap
+Everything has its pros and cons. We have talked about the features that make Bootstrap appealing. Now we will discuss a few flaws and drawbacks of Bootstrap. One of the biggest drawbacks is its free availability. Since it is a "Free for all" program, there are higher chances of people using common themes on their individual websites. Now, there is big competition to develop the most unique and different website using the same library that maybe 10,000+ people are already using or have used. Due to increased use in this modern day and time where websites have such a big part of a person’s everyday life, it has become quite easy to determine which websites and applications have used the same template unless they have been heavily and massively customized.
