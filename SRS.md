@@ -103,7 +103,7 @@ As a user, I can order a product from the application, so that I can get it easi
 
 **6) Return Product :**
 
-As a user, I can return a product if it's faulty. 
+* > As a user, I can return a product if it's faulty. 
 
 **Confirmation/Acceptance Criteria:**
 
