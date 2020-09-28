@@ -49,7 +49,7 @@ The add and remove item is performed by administrator/owner. Manager can check p
 
 **3.1 . Functional Requirements**
 
-Features of the Project
+**Features of the Project**
 
 1. User Registration
 
@@ -90,7 +90,7 @@ Features of the Project
 > * User can view their history 
 
 
-Features of Admin
+**Features of Admin**
 
 1. Product Management
 
