@@ -49,65 +49,73 @@ The add and remove item is performed by administrator/owner. Manager can check p
 
 **3.1 . Functional Requirements**
 
-**Features of the Project**
+**1) Product List:**
 
-1. User Registration
+As a user, I can see any product from the product list so that I can select or deselect any product before purchase.
 
-* > User can register using email
-* > User can register using number
+**Confirmation/Acceptance Criteria:**
 
-2. User login system
-
-> * User can log in if registered
-> * user can login using email/number and password
-
-3. Change password
-
-> * User can change password
-
-4. Forgot password
-
-> * User can recover their account if the forget password
-
-5. Profile management system
-
-> * User can set their image
-> * User can set user name
-> * User can change info
-> * User can add or remove address
-
-6. Shopping cart
-
-> * User can add items to cart
-> * User can remove items from cart
-
-7. Wishlist
-
-> * User can add item to their wishlist
-
-8. Order History
-
-> * User can view their history 
+> * Decide whether to add any product or not
+> * See details of any product.
+> * give the price of the product
 
 
-**Features of Admin**
+**2) Add Product:**
 
-1. Product Management
+As a user, I can insert any new product, change the price and details so that the new product will be on the product show list.
 
-> * User can add product
-> * User can delete product
-> * User can update info of a product
+**Confirmation/Acceptance Criteria:**
 
-2. Order Management System
+> * Can add any Product. 
+> * Know the product demand. 
+> * Know every detail of the product so that there will be no mistake. 
 
-> * User can update customer of their order
-> * User can manage priority of order
 
-3. User Management
+**3)Remove Product:**
 
-> * Use can update info
+As a user, I want to delete the product from the product list, so that I can change it anytime. 
 
-4. Category/ Sub Category Creation and more
+**Confirmation/Acceptance Criteria:**
 
-> * User can create new category of products 
-> * User can create sub-category of products
+> * Can remove a product if it's demand is low.
+> * Remove faulty product.
+
+
+**4) Request Product:**
+As a user, I can see upcoming product and request for new products.
+
+**Confirmation/Acceptance Criteria:**
+
+> * User can request for new products.
+> * Users will be able to see new products from the upcoming list.
+> * User can check or get a notification of the product list.
+
+**5) Order:**
+
+As a user, I can order a product from the application, so that I can get it easily.
+
+**Confirmation/Acceptance Criteria:**
+
+> * User will be able to see the product list and add product to their cart.
+> * User can pick up ordered product from the shop or can have delivered to an address.
+
+
+
+**6) Return Product :**
+
+As a user, I can return a product if it's faulty. 
+
+**Confirmation/Acceptance Criteria:**
+
+> * Can return a product.
+
+
+**3.2 Non-functional Requirements** 
+
+> 1. performance
+> 2. security
+> 3. availability
+> 4. serviceability
+> 5. capacity
+
+
